@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/db_name
+db.username=db_user_name
+db.password=db_password
