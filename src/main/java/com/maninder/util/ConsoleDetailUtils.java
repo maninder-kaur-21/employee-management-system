@@ -1,6 +1,6 @@
-package com.maninder.employeemanagement.util;
+package com.maninder.util;
 
-import com.maninder.employeemanagement.model.Employee;
+import com.maninder.model.Employee;
 
 public class ConsoleDetailUtils {
     public static void printEmployeeDetails(Employee employee) {

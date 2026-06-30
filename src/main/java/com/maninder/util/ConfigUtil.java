@@ -1,4 +1,4 @@
-package com.maninder.employeemanagement.util;
+package com.maninder.util;
 
 import java.io.IOException;
 import java.io.InputStream;

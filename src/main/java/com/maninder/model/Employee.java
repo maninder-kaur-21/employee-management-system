@@ -1,4 +1,4 @@
-package com.maninder.employeemanagement.model;
+package com.maninder.model;
 
 import java.math.BigDecimal;
 

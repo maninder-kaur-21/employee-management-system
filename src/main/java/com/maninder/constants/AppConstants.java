@@ -1,4 +1,4 @@
-package com.maninder.employeemanagement.constants;
+package com.maninder.constants;
 
 import java.math.BigDecimal;
 

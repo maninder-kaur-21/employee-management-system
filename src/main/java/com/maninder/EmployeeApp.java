@@ -1,15 +1,15 @@
-package com.maninder.employeemanagement;
+package com.maninder;
 
 import java.math.BigDecimal;
 import java.sql.*;
 import java.util.*;
 
-import com.maninder.employeemanagement.constants.AppConstants;
-import com.maninder.employeemanagement.dao.EmployeeDAO;
-import com.maninder.employeemanagement.model.Employee;
-import com.maninder.employeemanagement.util.DBUtils;
-import com.maninder.employeemanagement.util.ConsoleTableUtils;
-import com.maninder.employeemanagement.util.ConsoleDetailUtils;
+import com.maninder.constants.AppConstants;
+import com.maninder.dao.EmployeeDAO;
+import com.maninder.model.Employee;
+import com.maninder.util.DBUtils;
+import com.maninder.util.ConsoleTableUtils;
+import com.maninder.util.ConsoleDetailUtils;
 
 public class EmployeeApp {
 
